@@ -1,7 +1,15 @@
 import React from 'react';
 import { Breadcrumb } from '../components/ui/Breadcrumb';
+import { usePageConfig } from '../hooks/usePageConfig';
+import BlockRenderer from '../components/BlockRenderer';
 
 const PrivacyPage: React.FC = () => {
+  const { config } = usePageConfig('privacy');
+
+  if (config) {
+    return <BlockRenderer blocks={config.blocks} />;
+  }
+
   return (
     <>
       <Breadcrumb items={[{ label: 'Privacy Policy' }]} />

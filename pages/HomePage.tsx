@@ -5,11 +5,20 @@ import { DIY_PROJECTS_DATA } from '../data/diy-build-articles';
 import { SpeciesCard } from '../components/ui/SpeciesCard';
 import { DIYProjectCard } from '../components/ui/DIYProjectCard';
 import { NewsletterCTA } from '../components/ui/NewsletterCTA';
+import { usePageConfig } from '../hooks/usePageConfig';
+import BlockRenderer from '../components/BlockRenderer';
 
 const HomePage: React.FC = () => {
+  const { config } = usePageConfig('home');
   const featuredSpecies = SPECIES_DATA.slice(0, 4);
   const featuredProjects = DIY_PROJECTS_DATA.slice(0, 3);
 
+  // If published block config exists, render from blocks
+  if (config) {
+    return <BlockRenderer blocks={config.blocks} />;
+  }
+
+  // Fallback: original hardcoded content
   return (
     <>
       {/* Hero Section */}

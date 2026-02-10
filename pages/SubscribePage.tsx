@@ -1,4 +1,6 @@
 import React, { useState } from 'react';
+import { usePageConfig } from '../hooks/usePageConfig';
+import BlockRenderer from '../components/BlockRenderer';
 
 const benefits = [
   { icon: 'mail', title: 'Weekly Care Tips', description: 'Expert husbandry advice delivered every week' },
@@ -8,8 +10,13 @@ const benefits = [
 ];
 
 const SubscribePage: React.FC = () => {
+  const { config } = usePageConfig('subscribe');
   const [email, setEmail] = useState('');
   const [submitted, setSubmitted] = useState(false);
+
+  if (config) {
+    return <BlockRenderer blocks={config.blocks} />;
+  }
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();

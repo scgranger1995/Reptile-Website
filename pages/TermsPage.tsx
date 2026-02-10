@@ -1,7 +1,15 @@
 import React from 'react';
 import { Breadcrumb } from '../components/ui/Breadcrumb';
+import { usePageConfig } from '../hooks/usePageConfig';
+import BlockRenderer from '../components/BlockRenderer';
 
 const TermsPage: React.FC = () => {
+  const { config } = usePageConfig('terms');
+
+  if (config) {
+    return <BlockRenderer blocks={config.blocks} />;
+  }
+
   return (
     <>
       <Breadcrumb items={[{ label: 'Terms of Service' }]} />

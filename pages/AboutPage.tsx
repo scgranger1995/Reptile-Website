@@ -1,6 +1,8 @@
 import React from 'react';
 import { PageHero } from '../components/ui/PageHero';
 import { NewsletterCTA } from '../components/ui/NewsletterCTA';
+import { usePageConfig } from '../hooks/usePageConfig';
+import BlockRenderer from '../components/BlockRenderer';
 
 const values = [
   { icon: 'favorite', title: 'Animal Welfare First', description: 'Every piece of advice we publish prioritizes the health and well-being of animals above all else.' },
@@ -10,6 +12,12 @@ const values = [
 ];
 
 const AboutPage: React.FC = () => {
+  const { config } = usePageConfig('about');
+
+  if (config) {
+    return <BlockRenderer blocks={config.blocks} />;
+  }
+
   return (
     <>
       <PageHero

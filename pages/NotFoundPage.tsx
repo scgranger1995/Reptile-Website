@@ -1,7 +1,15 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import { usePageConfig } from '../hooks/usePageConfig';
+import BlockRenderer from '../components/BlockRenderer';
 
 const NotFoundPage: React.FC = () => {
+  const { config } = usePageConfig('not-found');
+
+  if (config) {
+    return <BlockRenderer blocks={config.blocks} />;
+  }
+
   return (
     <section className="mx-auto max-w-2xl px-4 py-32 text-center sm:px-6">
       <div className="mb-6">

@@ -1,8 +1,15 @@
 import React, { useState } from 'react';
 import { PageHero } from '../components/ui/PageHero';
+import { usePageConfig } from '../hooks/usePageConfig';
+import BlockRenderer from '../components/BlockRenderer';
 
 const ContactPage: React.FC = () => {
+  const { config } = usePageConfig('contact');
   const [submitted, setSubmitted] = useState(false);
+
+  if (config) {
+    return <BlockRenderer blocks={config.blocks} />;
+  }
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();

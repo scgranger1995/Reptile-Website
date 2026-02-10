@@ -1,8 +1,15 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
+import { usePageConfig } from '../hooks/usePageConfig';
+import BlockRenderer from '../components/BlockRenderer';
 
 const LoginPage: React.FC = () => {
+  const { config } = usePageConfig('login');
   const [showBanner, setShowBanner] = useState(false);
+
+  if (config) {
+    return <BlockRenderer blocks={config.blocks} />;
+  }
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();

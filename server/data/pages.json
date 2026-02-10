@@ -1,0 +1,891 @@
+[
+  {
+    "id": "home",
+    "route": "/",
+    "title": "Home Page",
+    "blocks": [
+      {
+        "id": "blk-0001",
+        "type": "hero-large",
+        "data": {
+          "backgroundImage": "https://lh3.googleusercontent.com/aida-public/AB6AXuDl64OsFBOXBA4h0vsNs6dSM_zNUWXdDOTbcr3qJceG7oedY5rBh8clWRxKeex-EgoL6rKg3ZS4mKHtxbIRLgoL_7OjIo66vckf9hkyZZO74g-GQ6O3SGAdtvx5jVabti1f4LMg8pqTG8mSzMgqOOIMoBYcHMscjK4ZI8UnywfuzMo4p91FRMWLh8HuxN1rGN2ZM09YNEudvuohApMKsd2Rc2qFdM_DwrfrHuGMvmI0OzAA0J1yAtP_W1vg-ijB2EfZCmQdW622sTM",
+          "badgeIcon": "verified",
+          "badgeText": "Expert Reviewed Content",
+          "title": "Master the Art of",
+          "titleAccent": "Reptile Husbandry",
+          "subtitle": "Discover comprehensive care guides and step-by-step DIY enclosure blueprints designed to help your scaly friends thrive in a naturalistic habitat.",
+          "primaryCta": {
+            "label": "View Care Guides",
+            "href": "/care-guides",
+            "icon": "arrow_forward"
+          },
+          "secondaryCta": {
+            "label": "Start a Build",
+            "href": "/diy-builds",
+            "icon": "construction"
+          },
+          "stats": [
+            {
+              "value": "50+",
+              "label": "Species Guides"
+            },
+            {
+              "value": "2k+",
+              "label": "Community Builds"
+            },
+            {
+              "value": "100%",
+              "label": "Vet Approved"
+            }
+          ]
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      },
+      {
+        "id": "blk-0002",
+        "type": "featured-species",
+        "data": {
+          "heading": "Featured Species Guides",
+          "subtitle": "Essential knowledge for keeper success. Select a species to learn about diet, habitat, and lighting.",
+          "count": 4,
+          "showViewAll": true
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      },
+      {
+        "id": "blk-0003",
+        "type": "featured-diy",
+        "data": {
+          "heading": "Latest DIY Enclosures",
+          "subtitle": "Get Building",
+          "count": 3,
+          "showViewAll": true
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      },
+      {
+        "id": "blk-0004",
+        "type": "newsletter-cta",
+        "data": {},
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      }
+    ],
+    "updatedAt": "2026-02-10T15:56:15.993Z",
+    "publishedAt": null
+  },
+  {
+    "id": "about",
+    "route": "/about",
+    "title": "About",
+    "blocks": [
+      {
+        "id": "blk-0005",
+        "type": "hero-page",
+        "data": {
+          "title": "About Reptile & DIY",
+          "subtitle": "Our mission is to empower reptile keepers with the knowledge and tools to provide exceptional care."
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      },
+      {
+        "id": "blk-0006",
+        "type": "text-section",
+        "data": {
+          "heading": "Our Story",
+          "body": "Reptile & DIY was born from a simple frustration: finding reliable, modern reptile care information shouldn't be this hard. Too many outdated care sheets, conflicting advice, and one-size-fits-all guides were leading new keepers astray. We set out to build the resource we wished we had when we started keeping reptiles.\n\nToday, we combine expert veterinary knowledge with hands-on building expertise to create the most comprehensive reptile husbandry platform online. From detailed species profiles to step-by-step DIY enclosure plans, everything we publish is designed to help your animals thrive."
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      },
+      {
+        "id": "blk-0007",
+        "type": "values-grid",
+        "data": {
+          "heading": "Our Values",
+          "columns": 4,
+          "items": [
+            {
+              "icon": "favorite",
+              "title": "Animal Welfare First",
+              "description": "Every piece of advice we publish prioritizes the health and well-being of animals above all else."
+            },
+            {
+              "icon": "science",
+              "title": "Evidence-Based",
+              "description": "Our guides are backed by veterinary science, peer-reviewed research, and decades of keeping experience."
+            },
+            {
+              "icon": "groups",
+              "title": "Community Driven",
+              "description": "We learn from our community of keepers and share knowledge openly to raise the standard of care."
+            },
+            {
+              "icon": "eco",
+              "title": "Conservation Minded",
+              "description": "We support captive-bred animals, ethical sourcing, and habitat conservation efforts worldwide."
+            }
+          ]
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      },
+      {
+        "id": "blk-0008",
+        "type": "newsletter-cta",
+        "data": {},
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      }
+    ],
+    "updatedAt": "2026-02-10T15:56:15.994Z",
+    "publishedAt": null
+  },
+  {
+    "id": "shop",
+    "route": "/shop",
+    "title": "Shop",
+    "blocks": [
+      {
+        "id": "blk-0009",
+        "type": "hero-page",
+        "data": {
+          "title": "Shop",
+          "subtitle": "Curated gear recommendations from experienced keepers. Quality equipment for healthy reptiles."
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      },
+      {
+        "id": "blk-0010",
+        "type": "coming-soon-banner",
+        "data": {
+          "icon": "storefront",
+          "heading": "Coming Soon",
+          "body": "We're building a curated shop with affiliate links to the best reptile gear. Subscribe to get notified when it launches."
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      },
+      {
+        "id": "blk-0011",
+        "type": "gear-categories",
+        "data": {
+          "heading": "Gear Categories",
+          "columns": 4,
+          "items": [
+            {
+              "name": "Heating Equipment",
+              "icon": "local_fire_department",
+              "description": "Heat mats, ceramic heat emitters, radiant heat panels"
+            },
+            {
+              "name": "UVB Lighting",
+              "icon": "light_mode",
+              "description": "Linear UVB tubes, mercury vapor bulbs, fixtures"
+            },
+            {
+              "name": "Substrates",
+              "icon": "landscape",
+              "description": "Bioactive soil mixes, coconut fiber, cypress mulch"
+            },
+            {
+              "name": "Enclosure Hardware",
+              "icon": "hardware",
+              "description": "Locks, hinges, ventilation screens, glass doors"
+            },
+            {
+              "name": "Décor & Hides",
+              "icon": "forest",
+              "description": "Cork bark, driftwood, artificial plants, hide boxes"
+            },
+            {
+              "name": "Feeding Supplies",
+              "icon": "restaurant",
+              "description": "Tongs, bowls, calcium powder, vitamin supplements"
+            },
+            {
+              "name": "Monitoring",
+              "icon": "thermostat",
+              "description": "Digital thermometers, hygrometers, thermostats"
+            },
+            {
+              "name": "Cleaning",
+              "icon": "cleaning_services",
+              "description": "Reptile-safe disinfectants, spot cleaners, tools"
+            }
+          ]
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      },
+      {
+        "id": "blk-0012",
+        "type": "newsletter-cta",
+        "data": {},
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      }
+    ],
+    "updatedAt": "2026-02-10T15:56:15.994Z",
+    "publishedAt": null
+  },
+  {
+    "id": "contact",
+    "route": "/contact",
+    "title": "Contact",
+    "blocks": [
+      {
+        "id": "blk-0013",
+        "type": "hero-page",
+        "data": {
+          "title": "Contact Us",
+          "subtitle": "Have a question, suggestion, or want to collaborate? We'd love to hear from you."
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      },
+      {
+        "id": "blk-0014",
+        "type": "contact-form",
+        "data": {},
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      }
+    ],
+    "updatedAt": "2026-02-10T15:56:15.994Z",
+    "publishedAt": null
+  },
+  {
+    "id": "terms",
+    "route": "/terms",
+    "title": "Terms of Service",
+    "blocks": [
+      {
+        "id": "blk-0015",
+        "type": "hero-page",
+        "data": {
+          "title": "Terms of Service",
+          "subtitle": "Please read these terms carefully before using our services."
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      },
+      {
+        "id": "blk-0016",
+        "type": "text-section",
+        "data": {
+          "heading": "Terms of Service",
+          "lastUpdated": "January 2025",
+          "body": "By accessing and using Reptile & DIY, you agree to be bound by these terms and conditions.\n\nAll content provided on this website is for informational purposes only. While we strive for accuracy, individual animal needs may vary. Always consult with a qualified veterinarian for specific medical advice.\n\nYou may not reproduce, distribute, or create derivative works from our content without express written permission."
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      },
+      {
+        "id": "blk-0017",
+        "type": "newsletter-cta",
+        "data": {},
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      }
+    ],
+    "updatedAt": "2026-02-10T15:56:15.994Z",
+    "publishedAt": null
+  },
+  {
+    "id": "privacy",
+    "route": "/privacy",
+    "title": "Privacy Policy",
+    "blocks": [
+      {
+        "id": "blk-0018",
+        "type": "hero-page",
+        "data": {
+          "title": "Privacy Policy",
+          "subtitle": "How we collect, use, and protect your information."
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      },
+      {
+        "id": "blk-0019",
+        "type": "text-section",
+        "data": {
+          "heading": "Privacy Policy",
+          "lastUpdated": "January 2025",
+          "body": "At Reptile & DIY, we respect your privacy and are committed to protecting your personal data.\n\nWe collect information you provide directly, such as your email for newsletter subscriptions. We use analytics to understand how visitors use our site.\n\nWe do not sell your personal information to third parties."
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      },
+      {
+        "id": "blk-0020",
+        "type": "newsletter-cta",
+        "data": {},
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      }
+    ],
+    "updatedAt": "2026-02-10T15:56:15.994Z",
+    "publishedAt": null
+  },
+  {
+    "id": "login",
+    "route": "/login",
+    "title": "Login",
+    "blocks": [
+      {
+        "id": "blk-0021",
+        "type": "hero-page",
+        "data": {
+          "title": "Sign In",
+          "subtitle": "Access your account and saved content."
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      },
+      {
+        "id": "blk-0022",
+        "type": "login-form",
+        "data": {},
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      }
+    ],
+    "updatedAt": "2026-02-10T15:56:15.994Z",
+    "publishedAt": null
+  },
+  {
+    "id": "subscribe",
+    "route": "/subscribe",
+    "title": "Subscribe",
+    "blocks": [
+      {
+        "id": "blk-0023",
+        "type": "hero-page",
+        "data": {
+          "title": "Subscribe",
+          "subtitle": "Get the latest care guides, DIY builds, and expert tips delivered to your inbox."
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      },
+      {
+        "id": "blk-0024",
+        "type": "subscribe-form",
+        "data": {
+          "heading": "Join Our Newsletter",
+          "body": "Stay up to date with the latest reptile care research, new DIY build plans, and community highlights. We send one email per week — no spam, ever."
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      }
+    ],
+    "updatedAt": "2026-02-10T15:56:15.994Z",
+    "publishedAt": null
+  },
+  {
+    "id": "not-found",
+    "route": "/404",
+    "title": "404 Not Found",
+    "blocks": [
+      {
+        "id": "blk-0025",
+        "type": "four-oh-four",
+        "data": {
+          "heading": "404",
+          "body": "The page you're looking for doesn't exist or has been moved.",
+          "icon": "explore_off"
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      }
+    ],
+    "updatedAt": "2026-02-10T15:56:15.994Z",
+    "publishedAt": null
+  },
+  {
+    "id": "species",
+    "route": "/species",
+    "title": "Species Index",
+    "blocks": [
+      {
+        "id": "blk-0026",
+        "type": "hero-page",
+        "data": {
+          "title": "Species Guides",
+          "subtitle": "Comprehensive care profiles for popular reptile species.",
+          "badge": "Expert Reviewed"
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      },
+      {
+        "id": "blk-0027",
+        "type": "species-grid",
+        "data": {
+          "columns": 4
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      },
+      {
+        "id": "blk-0028",
+        "type": "newsletter-cta",
+        "data": {},
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      }
+    ],
+    "updatedAt": "2026-02-10T15:56:15.994Z",
+    "publishedAt": null
+  },
+  {
+    "id": "care-guides",
+    "route": "/care-guides",
+    "title": "Care Guides",
+    "blocks": [
+      {
+        "id": "blk-0029",
+        "type": "hero-page",
+        "data": {
+          "title": "Care Guides",
+          "subtitle": "In-depth guides covering nutrition, habitat setup, health, and behavior for every skill level."
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      },
+      {
+        "id": "blk-0030",
+        "type": "article-grid",
+        "data": {
+          "columns": 3
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      },
+      {
+        "id": "blk-0031",
+        "type": "newsletter-cta",
+        "data": {},
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      }
+    ],
+    "updatedAt": "2026-02-10T15:56:15.994Z",
+    "publishedAt": null
+  },
+  {
+    "id": "diy-builds",
+    "route": "/diy-builds",
+    "title": "DIY Builds",
+    "blocks": [
+      {
+        "id": "blk-0032",
+        "type": "hero-page",
+        "data": {
+          "title": "DIY Enclosure Builds",
+          "subtitle": "Step-by-step build plans with materials lists, tools, and pro tips."
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      },
+      {
+        "id": "blk-0033",
+        "type": "article-grid",
+        "data": {
+          "columns": 3
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      },
+      {
+        "id": "blk-0034",
+        "type": "newsletter-cta",
+        "data": {},
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      }
+    ],
+    "updatedAt": "2026-02-10T15:56:15.994Z",
+    "publishedAt": null
+  },
+  {
+    "id": "care-guides-category",
+    "route": "/care-guides/:category",
+    "title": "Care Guides Category",
+    "blocks": [
+      {
+        "id": "blk-0035",
+        "type": "hero-page",
+        "data": {
+          "title": "Care Guides",
+          "subtitle": "Browse by category"
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      },
+      {
+        "id": "blk-0036",
+        "type": "category-filter",
+        "data": {
+          "items": []
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      },
+      {
+        "id": "blk-0037",
+        "type": "article-grid",
+        "data": {
+          "columns": 3
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      },
+      {
+        "id": "blk-0038",
+        "type": "newsletter-cta",
+        "data": {},
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      }
+    ],
+    "updatedAt": "2026-02-10T15:56:15.994Z",
+    "publishedAt": null
+  },
+  {
+    "id": "diy-builds-category",
+    "route": "/diy-builds/:category",
+    "title": "DIY Builds Category",
+    "blocks": [
+      {
+        "id": "blk-0039",
+        "type": "hero-page",
+        "data": {
+          "title": "DIY Builds",
+          "subtitle": "Browse by category"
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      },
+      {
+        "id": "blk-0040",
+        "type": "category-filter",
+        "data": {
+          "items": []
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      },
+      {
+        "id": "blk-0041",
+        "type": "article-grid",
+        "data": {
+          "columns": 3
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      },
+      {
+        "id": "blk-0042",
+        "type": "newsletter-cta",
+        "data": {},
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      }
+    ],
+    "updatedAt": "2026-02-10T15:56:15.994Z",
+    "publishedAt": null
+  },
+  {
+    "id": "care-guide-article",
+    "route": "/care-guides/article/:slug",
+    "title": "Care Guide Article",
+    "blocks": [
+      {
+        "id": "blk-0043",
+        "type": "breadcrumb",
+        "data": {
+          "items": [
+            {
+              "label": "Home",
+              "to": "/"
+            },
+            {
+              "label": "Care Guides",
+              "to": "/care-guides"
+            }
+          ]
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      },
+      {
+        "id": "blk-0044",
+        "type": "text-section",
+        "data": {
+          "heading": "Article Title",
+          "body": "Article content loaded from data."
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      },
+      {
+        "id": "blk-0045",
+        "type": "newsletter-cta",
+        "data": {},
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      }
+    ],
+    "updatedAt": "2026-02-10T15:56:15.994Z",
+    "publishedAt": null
+  },
+  {
+    "id": "species-detail",
+    "route": "/species/:slug",
+    "title": "Species Detail",
+    "blocks": [
+      {
+        "id": "blk-0046",
+        "type": "breadcrumb",
+        "data": {
+          "items": [
+            {
+              "label": "Home",
+              "to": "/"
+            },
+            {
+              "label": "Species",
+              "to": "/species"
+            }
+          ]
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      },
+      {
+        "id": "blk-0047",
+        "type": "text-section",
+        "data": {
+          "heading": "Species Name",
+          "body": "Species content loaded from data."
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      },
+      {
+        "id": "blk-0048",
+        "type": "newsletter-cta",
+        "data": {},
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      }
+    ],
+    "updatedAt": "2026-02-10T15:56:15.994Z",
+    "publishedAt": null
+  },
+  {
+    "id": "diy-build-article",
+    "route": "/diy-builds/article/:slug",
+    "title": "DIY Build Article",
+    "blocks": [
+      {
+        "id": "blk-0049",
+        "type": "breadcrumb",
+        "data": {
+          "items": [
+            {
+              "label": "Home",
+              "to": "/"
+            },
+            {
+              "label": "DIY Builds",
+              "to": "/diy-builds"
+            }
+          ]
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      },
+      {
+        "id": "blk-0050",
+        "type": "text-section",
+        "data": {
+          "heading": "Build Title",
+          "body": "Build content loaded from data."
+        },
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      },
+      {
+        "id": "blk-0051",
+        "type": "newsletter-cta",
+        "data": {},
+        "settings": {
+          "visible": true,
+          "paddingTop": "none",
+          "paddingBottom": "none"
+        }
+      }
+    ],
+    "updatedAt": "2026-02-10T15:56:15.994Z",
+    "publishedAt": null
+  }
+]

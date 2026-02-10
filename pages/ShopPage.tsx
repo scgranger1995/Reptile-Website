@@ -1,6 +1,8 @@
 import React from 'react';
 import { PageHero } from '../components/ui/PageHero';
 import { NewsletterCTA } from '../components/ui/NewsletterCTA';
+import { usePageConfig } from '../hooks/usePageConfig';
+import BlockRenderer from '../components/BlockRenderer';
 
 const gearCategories = [
   { name: 'Heating Equipment', icon: 'local_fire_department', description: 'Heat mats, ceramic heat emitters, radiant heat panels' },
@@ -14,6 +16,12 @@ const gearCategories = [
 ];
 
 const ShopPage: React.FC = () => {
+  const { config } = usePageConfig('shop');
+
+  if (config) {
+    return <BlockRenderer blocks={config.blocks} />;
+  }
+
   return (
     <>
       <PageHero
