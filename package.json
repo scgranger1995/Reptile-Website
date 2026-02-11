@@ -9,11 +9,14 @@
     "dev:all": "concurrently \"npm run dev\" \"npm run dev:server\"",
     "seed": "tsx server/seed.ts",
     "seed:pages": "tsx server/seed-pages.ts",
+    "seed:neon": "tsx scripts/seed-neon.ts",
     "build": "vite build",
     "preview": "vite preview"
   },
   "dependencies": {
     "@google/genai": "^1.40.0",
+    "@neondatabase/serverless": "^1.0.2",
+    "@vercel/node": "^5.6.1",
     "bcryptjs": "^3.0.3",
     "cors": "^2.8.6",
     "express": "^5.2.1",

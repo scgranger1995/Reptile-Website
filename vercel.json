@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/api/public/:resource/:id", "destination": "/api/public?resource=:resource&id=:id" },
+    { "source": "/api/public/:resource", "destination": "/api/public?resource=:resource" },
+    { "source": "/((?!api/).*)", "destination": "/index.html" }
+  ]
+}
