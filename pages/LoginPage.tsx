@@ -37,11 +37,11 @@ const LoginPage: React.FC = () => {
       <form onSubmit={handleSubmit} className="space-y-4">
         <div>
           <label className="block text-sm font-medium text-slate-900 dark:text-white mb-2">Email</label>
-          <input type="email" required className="w-full rounded-lg border border-stone-200 dark:border-stone-700 bg-white dark:bg-[#1C241D] px-4 py-3 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="your@email.com" />
+          <input type="email" name="email" autoComplete="email" required className="w-full rounded-lg border border-stone-200 dark:border-stone-700 bg-white dark:bg-[#1C241D] px-4 py-3 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="your@email.com" />
         </div>
         <div>
           <label className="block text-sm font-medium text-slate-900 dark:text-white mb-2">Password</label>
-          <input type="password" required className="w-full rounded-lg border border-stone-200 dark:border-stone-700 bg-white dark:bg-[#1C241D] px-4 py-3 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="Enter password" />
+          <input type="password" name="password" autoComplete="current-password" required className="w-full rounded-lg border border-stone-200 dark:border-stone-700 bg-white dark:bg-[#1C241D] px-4 py-3 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="Enter password" />
         </div>
         <button type="submit" className="w-full rounded-lg bg-primary px-6 py-3 font-bold text-background-dark hover:bg-green-400 transition-colors">
           Sign In

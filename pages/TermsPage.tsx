@@ -20,7 +20,7 @@ const TermsPage: React.FC = () => {
 
           <section>
             <h2 className="font-display text-xl font-bold text-slate-900 dark:text-white">1. Acceptance of Terms</h2>
-            <p className="text-slate-600 dark:text-stone-300">By accessing and using Reptile & DIY, you accept and agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our website.</p>
+            <p className="text-slate-600 dark:text-stone-300">By accessing and using Tiny Tails and Scales, you accept and agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our website.</p>
           </section>
 
           <section>
@@ -35,7 +35,7 @@ const TermsPage: React.FC = () => {
 
           <section>
             <h2 className="font-display text-xl font-bold text-slate-900 dark:text-white">4. Intellectual Property</h2>
-            <p className="text-slate-600 dark:text-stone-300">All content, images, and designs on Reptile & DIY are protected by copyright. You may share our content with attribution but may not reproduce it for commercial purposes without written permission.</p>
+            <p className="text-slate-600 dark:text-stone-300">All content, images, and designs on Tiny Tails and Scales are protected by copyright. You may share our content with attribution but may not reproduce it for commercial purposes without written permission.</p>
           </section>
 
           <section>

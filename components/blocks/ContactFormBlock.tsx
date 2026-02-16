@@ -43,6 +43,7 @@ const ContactFormBlock: React.FC<{ data: ContactFormData }> = ({ data }) => {
             <label className="block text-sm font-medium text-slate-900 dark:text-white mb-2">Name</label>
             <input
               type="text"
+              name="name"
               required
               className="w-full rounded-lg border border-stone-200 dark:border-stone-700 bg-white dark:bg-[#1C241D] px-4 py-3 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent"
               placeholder="Your name"
@@ -52,6 +53,7 @@ const ContactFormBlock: React.FC<{ data: ContactFormData }> = ({ data }) => {
             <label className="block text-sm font-medium text-slate-900 dark:text-white mb-2">Email</label>
             <input
               type="email"
+              name="email"
               required
               className="w-full rounded-lg border border-stone-200 dark:border-stone-700 bg-white dark:bg-[#1C241D] px-4 py-3 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent"
               placeholder="your@email.com"
@@ -60,6 +62,7 @@ const ContactFormBlock: React.FC<{ data: ContactFormData }> = ({ data }) => {
           <div>
             <label className="block text-sm font-medium text-slate-900 dark:text-white mb-2">Subject</label>
             <select
+              name="subject"
               required
               className="w-full rounded-lg border border-stone-200 dark:border-stone-700 bg-white dark:bg-[#1C241D] px-4 py-3 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent"
             >
@@ -72,6 +75,7 @@ const ContactFormBlock: React.FC<{ data: ContactFormData }> = ({ data }) => {
           <div>
             <label className="block text-sm font-medium text-slate-900 dark:text-white mb-2">Message</label>
             <textarea
+              name="message"
               required
               rows={6}
               className="w-full rounded-lg border border-stone-200 dark:border-stone-700 bg-white dark:bg-[#1C241D] px-4 py-3 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent resize-none"

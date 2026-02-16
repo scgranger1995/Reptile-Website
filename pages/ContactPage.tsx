@@ -37,15 +37,15 @@ const ContactPage: React.FC = () => {
           <form onSubmit={handleSubmit} className="space-y-6">
             <div>
               <label className="block text-sm font-medium text-slate-900 dark:text-white mb-2">Name</label>
-              <input type="text" required className="w-full rounded-lg border border-stone-200 dark:border-stone-700 bg-white dark:bg-[#1C241D] px-4 py-3 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="Your name" />
+              <input type="text" name="name" required className="w-full rounded-lg border border-stone-200 dark:border-stone-700 bg-white dark:bg-[#1C241D] px-4 py-3 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="Your name" />
             </div>
             <div>
               <label className="block text-sm font-medium text-slate-900 dark:text-white mb-2">Email</label>
-              <input type="email" required className="w-full rounded-lg border border-stone-200 dark:border-stone-700 bg-white dark:bg-[#1C241D] px-4 py-3 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="your@email.com" />
+              <input type="email" name="email" required className="w-full rounded-lg border border-stone-200 dark:border-stone-700 bg-white dark:bg-[#1C241D] px-4 py-3 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="your@email.com" />
             </div>
             <div>
               <label className="block text-sm font-medium text-slate-900 dark:text-white mb-2">Subject</label>
-              <select required className="w-full rounded-lg border border-stone-200 dark:border-stone-700 bg-white dark:bg-[#1C241D] px-4 py-3 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent">
+              <select name="subject" required className="w-full rounded-lg border border-stone-200 dark:border-stone-700 bg-white dark:bg-[#1C241D] px-4 py-3 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent">
                 <option value="">Select a subject</option>
                 <option value="general">General Inquiry</option>
                 <option value="care">Care Guide Question</option>
@@ -56,7 +56,7 @@ const ContactPage: React.FC = () => {
             </div>
             <div>
               <label className="block text-sm font-medium text-slate-900 dark:text-white mb-2">Message</label>
-              <textarea required rows={6} className="w-full rounded-lg border border-stone-200 dark:border-stone-700 bg-white dark:bg-[#1C241D] px-4 py-3 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent resize-none" placeholder="Tell us what's on your mind..." />
+              <textarea name="message" required rows={6} className="w-full rounded-lg border border-stone-200 dark:border-stone-700 bg-white dark:bg-[#1C241D] px-4 py-3 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent resize-none" placeholder="Tell us what's on your mind..." />
             </div>
             <button type="submit" className="w-full rounded-lg bg-primary px-6 py-3 font-bold text-background-dark hover:bg-green-400 transition-colors">
               Send Message

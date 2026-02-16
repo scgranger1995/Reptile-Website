@@ -18,7 +18,7 @@ export const Header: React.FC = () => {
           <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary text-background-dark">
             <span className="material-symbols-outlined">pets</span>
           </div>
-          <span className="font-display text-xl font-bold tracking-tight text-slate-900 dark:text-white">Reptile & DIY</span>
+          <span className="font-display text-xl font-bold tracking-tight text-slate-900 dark:text-white">Tiny Tails & Scales</span>
         </Link>
 
         <nav className="hidden md:flex items-center gap-8">

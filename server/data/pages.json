@@ -98,7 +98,7 @@
         "id": "blk-0005",
         "type": "hero-page",
         "data": {
-          "title": "About Reptile & DIY",
+          "title": "About Tiny Tails and Scales",
           "subtitle": "Our mission is to empower reptile keepers with the knowledge and tools to provide exceptional care."
         },
         "settings": {
@@ -112,7 +112,7 @@
         "type": "text-section",
         "data": {
           "heading": "Our Story",
-          "body": "Reptile & DIY was born from a simple frustration: finding reliable, modern reptile care information shouldn't be this hard. Too many outdated care sheets, conflicting advice, and one-size-fits-all guides were leading new keepers astray. We set out to build the resource we wished we had when we started keeping reptiles.\n\nToday, we combine expert veterinary knowledge with hands-on building expertise to create the most comprehensive reptile husbandry platform online. From detailed species profiles to step-by-step DIY enclosure plans, everything we publish is designed to help your animals thrive."
+          "body": "Tiny Tails and Scales was born from a simple frustration: finding reliable, modern reptile care information shouldn't be this hard. Too many outdated care sheets, conflicting advice, and one-size-fits-all guides were leading new keepers astray. We set out to build the resource we wished we had when we started keeping reptiles.\n\nToday, we combine expert veterinary knowledge with hands-on building expertise to create the most comprehensive reptile husbandry platform online. From detailed species profiles to step-by-step DIY enclosure plans, everything we publish is designed to help your animals thrive."
         },
         "settings": {
           "visible": true,
@@ -326,7 +326,7 @@
         "data": {
           "heading": "Terms of Service",
           "lastUpdated": "January 2025",
-          "body": "By accessing and using Reptile & DIY, you agree to be bound by these terms and conditions.\n\nAll content provided on this website is for informational purposes only. While we strive for accuracy, individual animal needs may vary. Always consult with a qualified veterinarian for specific medical advice.\n\nYou may not reproduce, distribute, or create derivative works from our content without express written permission."
+          "body": "By accessing and using Tiny Tails and Scales, you agree to be bound by these terms and conditions.\n\nAll content provided on this website is for informational purposes only. While we strive for accuracy, individual animal needs may vary. Always consult with a qualified veterinarian for specific medical advice.\n\nYou may not reproduce, distribute, or create derivative works from our content without express written permission."
         },
         "settings": {
           "visible": true,
@@ -372,7 +372,7 @@
         "data": {
           "heading": "Privacy Policy",
           "lastUpdated": "January 2025",
-          "body": "At Reptile & DIY, we respect your privacy and are committed to protecting your personal data.\n\nWe collect information you provide directly, such as your email for newsletter subscriptions. We use analytics to understand how visitors use our site.\n\nWe do not sell your personal information to third parties."
+          "body": "At Tiny Tails and Scales, we respect your privacy and are committed to protecting your personal data.\n\nWe collect information you provide directly, such as your email for newsletter subscriptions. We use analytics to understand how visitors use our site.\n\nWe do not sell your personal information to third parties."
         },
         "settings": {
           "visible": true,

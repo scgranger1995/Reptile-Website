@@ -36,7 +36,7 @@ const emptyForm: CareGuideFormData = {
   title: '',
   slug: '',
   category: AnimalCategory.LIZARDS,
-  author: 'Reptile & DIY Team',
+  author: 'Tiny Tails and Scales Team',
   date: new Date().toISOString().split('T')[0],
   readTime: '',
   difficulty: Difficulty.BEGINNER,

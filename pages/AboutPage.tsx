@@ -21,7 +21,7 @@ const AboutPage: React.FC = () => {
   return (
     <>
       <PageHero
-        title="About Reptile & DIY"
+        title="About Tiny Tails and Scales"
         subtitle="Our mission is to empower reptile keepers with the knowledge and tools to provide exceptional care."
       />
 
@@ -29,7 +29,7 @@ const AboutPage: React.FC = () => {
         <div className="prose prose-lg dark:prose-invert max-w-none">
           <h2 className="font-display text-2xl font-bold text-slate-900 dark:text-white">Our Story</h2>
           <p className="text-slate-600 dark:text-stone-300 leading-relaxed">
-            Reptile & DIY was born from a simple frustration: finding reliable, modern reptile care information shouldn't be this hard. Too many outdated care sheets, conflicting advice, and one-size-fits-all guides were leading new keepers astray. We set out to build the resource we wished we had when we started keeping reptiles.
+            Tiny Tails and Scales was born from a simple frustration: finding reliable, modern reptile care information shouldn't be this hard. Too many outdated care sheets, conflicting advice, and one-size-fits-all guides were leading new keepers astray. We set out to build the resource we wished we had when we started keeping reptiles.
           </p>
           <p className="text-slate-600 dark:text-stone-300 leading-relaxed">
             Today, we combine expert veterinary knowledge with hands-on building expertise to create the most comprehensive reptile husbandry platform online. From detailed species profiles to step-by-step DIY enclosure plans, everything we publish is designed to help your animals thrive.

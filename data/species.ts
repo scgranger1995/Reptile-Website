@@ -180,7 +180,7 @@ export const SPECIES_DATA: SpeciesGuide[] = [
     scientificName: 'Pogona vitticeps',
     difficulty: Difficulty.BEGINNER,
     image:
-      'https://images.unsplash.com/photo-1585095595205-e68428a9e205?w=600&h=400&fit=crop',
+      'https://lh3.googleusercontent.com/aida-public/AB6AXuDl64OsFBOXBA4h0vsNs6dSM_zNUWXdDOTbcr3qJceG7oedY5rBh8clWRxKeex-EgoL6rKg3ZS4mKHtxbIRLgoL_7OjIo66vckf9hkyZZO74g-GQ6O3SGAdtvx5jVabti1f4LMg8pqTG8mSzMgqOOIMoBYcHMscjK4ZI8UnywfuzMo4p91FRMWLh8HuxN1rGN2ZM09YNEudvuohApMKsd2Rc2qFdM_DwrfrHuGMvmI0OzAA0J1yAtP_W1vg-ijB2EfZCmQdW622sTM',
     tags: ['Arid', 'Omnivore', 'Diurnal'],
     lifespan: '10-15 years',
     adultSize: '18-24 inches',
@@ -266,7 +266,7 @@ export const SPECIES_DATA: SpeciesGuide[] = [
     scientificName: 'Morelia viridis',
     difficulty: Difficulty.EXPERT,
     image:
-      'https://images.unsplash.com/photo-1531567001548-30b751ea94a5?w=600&h=400&fit=crop',
+      'https://images.unsplash.com/photo-1570741066052-817c6de995c8?w=600&h=400&fit=crop',
     tags: ['Tropical', 'Carnivore', 'Arboreal'],
     lifespan: '15-20 years',
     adultSize: '4-6 feet',
@@ -309,7 +309,7 @@ export const SPECIES_DATA: SpeciesGuide[] = [
     scientificName: 'Chamaeleo calyptratus',
     difficulty: Difficulty.INTERMEDIATE,
     image:
-      'https://images.unsplash.com/photo-1504450874802-0ba2bcd659e0?w=600&h=400&fit=crop',
+      'https://images.unsplash.com/photo-1559253664-ca249d4608c6?w=600&h=400&fit=crop',
     tags: ['Tropical', 'Insectivore', 'Arboreal'],
     lifespan: '5-8 years',
     adultSize: '12-24 inches (males larger)',
